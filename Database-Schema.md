@@ -1,4 +1,4 @@
-![Capture](https://github.com/user-attachments/assets/aeaae16e-d7a6-49f2-a75e-186a08769d99)
+![Capture](https://github.com/user-attachments/assets/cea8fa52-4739-4828-84e8-ff3810152191)
 
 # **Tables**
 ## `users`
