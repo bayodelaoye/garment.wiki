@@ -11,108 +11,86 @@
 | email       | string    | not null, unique          |
 | username    | string    | not null, unique          |
 | hashed_password | string| not null                  |
-| address     | string    | not null                  |
-| city        | string    | not null                  |
-| state       | string    | not null                  |
-| zip         | integer   | not null                  |
-| phone       | integer   | not null                  |
-| ssn         | integer   | not null, unique          |
-| birthday    | date      | not null                  |
-| citizenship | string    | not null                  |
-| created_at  | datetime  | not null                  |
-| updated_at  | datetime  | not null                  |
+| profile_url | string    | not null                  |
+| created_at  | datetime  |                           |
+| updated_at  | datetime  |                           |
 
-## `stocks`
+## `garments`
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
-| company_name| string    | not null              |
-| ticker_symbol| string   | not null              |
-| current_price| decimal  | not null              |
+| user_id     | integer   | not null, foreign key |
+| title       | string    | not null              |
+| price       | decimal   | not null              |
+| discounted_price | decimal| not null            |
 | description | string    | not null              |
-| ceo         | string    | not null              |
-| employees   | integer   | not null              |
-| headquarters| string    | not null              |
-| founded     | integer   | not null              |
-| market_cap  | decimal   | not null              |
-| price_earnings_ratio   | decimal   | not null   |
-| dividend_yield| decimal| not null               |
-| average_volume| decimal | not null              |
-| high_today  | decimal   | not null              |
-| low_today   | decimal   | not null              |
-| open_price  | decimal   | not null              |
-| volume      | decimal   | not null              |
-| fifty_two_week_high| decimal  | not null        |
-| fifty_two_week_low| decimal   | not null        |
-| created_at  | datetime  | not null              |
-| updated_at  | datetime  | not null              |
+| inventory   | integer   | not null              |
+| category    | string    | not null              |
+| created_at  | datetime  |                       |
+| updated_at  | datetime  |                       |
 
-## `portfolios`
+## `garment_images `
 
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
 | id            | integer   | not null, primary key |
 | user_id       | integer   | not null, foreign key |
-| portfolio_name| string    | not null              |
-| cash_balance  | decimal   | not null              |
-| total_amount  | decimal   | not null              |
-| is_active     | boolean   | not null              |
-| created_at    | datetime  | not null              |
-| updated_at    | datetime  | not null              |
+| garment_id    | integer   | not null, foreign key |
+| url           | string    | not null              |
+| preview       | boolean   | not null              |
+| created_at    | datetime  |                       |
+| updated_at    | datetime  |                       |
 
 * `user_id` references `users` table
 
-## `portfolio_stocks`
+## `reviews `
 
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
 | id            | integer   | not null, primary key |
-| portfolio_id  | integer   | not null, foreign key |
-| stock_id      | integer   | not null, foreign key |
-| created_at    | datetime  | not null              |
-| updated_at    | datetime  | not null              |
+| user_id       | integer   | not null, foreign key |
+| garment_id    | integer   | not null, foreign key |
+| review        | string    | not null              |
+| stars         | integer   | not null              |
+| created_at    | datetime  |                       |
+| updated_at    | datetime  |                       |
 
 * `portfolio_id` references `portfolios` table
 * `stock_id` references `stocks` table
 
-## `transactions`
-
-| column name   | data type | details                        |
-|---------------|-----------|--------------------------------|
-| id            | integer   | not null, primary key          |
-| stock_id      | integer   | not null, foreign key          |
-| portfolio_id  | integer   | not null, foreign key          |
-| type          | string    | not null                       |
-| date          | date      | not null                       |
-| stock         | string    | not null                       |
-| quantity      | integer   | not null                       |
-| transaction_price| decimal | not null                      |
-| created_at    | datetime  | not null                       |
-| updated_at    | datetime  | not null                       |
-
-* `stock_id` references `stocks` table
-* `portfolio_id` references `portfolios` table
-
-## `watch_lists`
+## `cart`
 
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | id            | integer   | not null, primary key          |
 | user_id       | integer   | not null, foreign key          |
-| name          | string    | not null                       |
-| created_at    | datetime  | not null                       |
-| updated_at    | datetime  | not null                       |
+| created_at    | datetime  |                                |
+| updated_at    | datetime  |                                |
 
-* `user_id` references `users` table
+* `stock_id` references `stocks` table
+* `portfolio_id` references `portfolios` table
 
-## `watch_list_stocks`
+## `cart_items`
 
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | id            | integer   | not null, primary key          |
-| stock_id      | integer   | not null, foreign key          |
-| watchlist_id  | integer   | not null, foreign key          |
+| cart_id       | integer   | not null, foreign key          |
+| garment_id    | integer   | not null, foreign key          |
+| quantity      | integer   | not null                       |
+| created_at    | datetime  |                                |
+| updated_at    | datetime  |                                |
+
+* `user_id` references `users` table
+
+## `favorites`
+
+| column name   | data type | details                        |
+|---------------|-----------|--------------------------------|
+| id            | integer   | not null, primary key          |
+| user_id       | integer   | not null, foreign key          |
+| garment_id    | integer   | not null, foreign key          |
 | created_at    | datetime  | not null                       |
 | updated_at    | datetime  | not null                       |
 
