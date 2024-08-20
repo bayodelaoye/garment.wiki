@@ -36,35 +36,83 @@
     * I can log out of my account and be redirected to a page displaying recent FauxTweets.
       * So that I can easily log out to keep my information secure.
 
-## Portfolio
+## Garment
 
-### View Portfolio
+### Create Garment
 
-* As a logged in user, I want to be able to view my portfolio.
-  * When I'm on the `/portfolio` page:
-   * I can see all my assets.
-   * I can update my portfolio.
-      * So that I can add money.
-   * I can delete my portfolio.
-      * So that I can sell stocks.
+* As a logged in admin, I want to be able to create a new product.
+  * When I'm on the `/admin` page:
+   * I can access a form to create a new garment.
+      * The form contains inputs such as the product name and description.
 
-### View Stock Details
+### View Garment
 
-* As a logged in _or_ logged out user, I want to be able to view detail of a stock.
-  * When I'm on the `/stocks/:stockId` page:
-    * I can view the detail of the selected stock.
-      * So I can purchase stocks and add them to my portfolio.
-      * So I can update the amount of stocks I want to purchase.
-      * So I can so I can sell stocks from my portfolio.
+* As a logged in or logged out user, I want to be able to view all the different garments.
+  * When I'm on the `/products/men` page:
+   * I can see all the garments for men.
+  * When I'm on the `/products/:produdId` page:
+   * I can see all the details for that particular garment.
 
-### Watchlist
+### Edit a product listing
 
-* As a logged in user, I want to be able to view a list of watched stocks.
-  * When I'm on the `/stocks/watchlist` page:
-    * I can view all of my watched stocks.
-      * So I can see the daily price and performance at a glance. 
-    * I can add a stock to my watchlist.
-    * I can remove a stock from my watchlist. 
+* As a logged in admin, I want to be able to edit a garment.
+  * When I'm on the `/admin` page:
+   * I can choose from a list of products to edit.
+      * After the edit is successful, I will be redirected to that product details page.
+
+### Delete a product
+
+* As a logged in admin, I want to be able to delete a product.
+  * When I'm on the `/admin` page:
+   * I can select any garment to delete.
+      * Deleted products should not be visible to anyone.
+
+## Reviews
+
+### Create Review
+* As a logged in user, I want to be able to create a review for a product.
+  * When I'm on the `/product/:garmentId` page:
+    * I can view all the reviews of a garment.
+
+### View Reviews
+* As a logged in _or_ logged out user, I want to be able to view the reviews of a garment.
+  * When I'm on the `/product/:garmentId` page:
+    * I can view all the reviews of a garment.
+
+### Update a Review
+* As a logged in user, I want to be able to update a review for a product.
+  * When I'm on the `/product/:garmentId` page:
+    * I can click a button that opens up a modal to edit my review.
+
+### Delete a Review
+* As a logged in user, I want to be able to delete a review for a product.
+  * When I click on the delete button, it opens up a modal to delete the review:
+
+## Cart
+
+### Add to cart
+
+* As a logged in user, I want to be able to add items to my cart.
+  * When I'm on the `/products/women` page:
+    * I can click a button to add items to my cart
+
+### View what is in my cart
+
+* As a logged in user, I want to be able to view what's in my cart.
+  * When I'm on the `/cart` page:
+    * I can view all the items in my cart.
+
+### Update my cart
+
+* As a logged in user, I want to be able to update my cart.
+  * When I'm on the `/cart` page:
+    * I can increase the quantity of any item I wish to purchase.
+
+### Delete from cart
+
+* As a logged in user, I want to be able to delete from my cart.
+  * When I'm on the `/cart` page:
+    * I can remove any item from my cart.
 
 ### Search
 
