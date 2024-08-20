@@ -71,17 +71,17 @@
 
 ### Create Review
 * As a logged in user, I want to be able to create a review for a product.
-  * When I'm on the `/product/:garmentId` page:
+  * When I'm on the `/garment/:garmentId` page:
     * I can view all the reviews of a garment.
 
 ### View Reviews
 * As a logged in _or_ logged out user, I want to be able to view the reviews of a garment.
-  * When I'm on the `/product/:garmentId` page:
+  * When I'm on the `/garment/:garmentId` page:
     * I can view all the reviews of a garment.
 
 ### Update a Review
 * As a logged in user, I want to be able to update a review for a product.
-  * When I'm on the `/product/:garmentId` page:
+  * When I'm on the `/garment/:garmentId` page:
     * I can click a button that opens up a modal to edit my review.
 
 ### Delete a Review
@@ -93,7 +93,7 @@
 ### Add to cart
 
 * As a logged in user, I want to be able to add items to my cart.
-  * When I'm on the `/products/women` page:
+  * When I'm on the `/garment/women` page:
     * I can click a button to add items to my cart
 
 ### View what is in my cart
@@ -126,11 +126,11 @@
 ### View favorites
 
 * As a logged in user, I want to be able to view my list of favorite garments.  
-  * When I'm on the `/product/:garmentId` page:
+  * When I'm on the `/garment/:garmentId` page:
     * I can click on a "Add to Favorites" button to add the garment to my favorites list.
 
 ### Delete a garment from favorites list
 
 * As a logged in user, I want to be able to remove a garment from my list of favorites.  
-  * When I'm on a garment's detail page at `/product/:garmentId and the garment is already in my favorites
+  * When I'm on a garment's detail page at `/garment/:garmentId and the garment is already in my favorites
     * I can click on a "Remove from Favorites" button to remove the garment from my favorites list.
