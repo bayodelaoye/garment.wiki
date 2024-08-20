@@ -1,3 +1,9 @@
+## User
+- Users can sign up, log in, log out.
+- Users can use a demo login to try the site.
+- Users can't use certain features without logging in (like creating reviews or adding to favorites).
+- Logged in users and logged out users are directed to the home page.
+
 ## Portfolio
 - [ ] Users should be able to view their portfolio. 
 - [ ] Users should be able to create a new portfolio. 
