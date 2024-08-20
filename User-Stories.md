@@ -41,29 +41,29 @@
 ### Create Garment
 
 * As a logged in admin, I want to be able to create a new product.
-  * When I'm on the `/admin` page:
+  * When I'm on the `/garment/new` page:
    * I can access a form to create a new garment.
       * The form contains inputs such as the product name and description.
 
 ### View Garment
 
 * As a logged in or logged out user, I want to be able to view all the different garments.
-  * When I'm on the `/products/men` page:
+  * When I'm on the `/garments/men` page:
    * I can see all the garments for men.
-  * When I'm on the `/products/:produdId` page:
+  * When I'm on the `/garments/:garmentId` page:
    * I can see all the details for that particular garment.
 
 ### Edit a product listing
 
 * As a logged in admin, I want to be able to edit a garment.
-  * When I'm on the `/admin` page:
+  * When I'm on the `/garment/:garmentId/edit` page:
    * I can choose from a list of products to edit.
       * After the edit is successful, I will be redirected to that product details page.
 
 ### Delete a product
 
 * As a logged in admin, I want to be able to delete a product.
-  * When I'm on the `/admin` page:
+  * When I'm on the `/garment/current` page:
    * I can select any garment to delete.
       * Deleted products should not be visible to anyone.
 
