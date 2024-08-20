@@ -1,31 +1,36 @@
 ## User
-- Users can sign up, log in, log out.
-- Users can use a demo login to try the site.
-- Users can't use certain features without logging in (like creating reviews or adding to favorites).
-- Logged in users and logged out users are directed to the home page.
+- [ ] Users can sign up, log in, log out.
+- [ ] Users can use a demo login to try the site.
+- [ ] Users can't use certain features without logging in (like creating reviews or adding to favorites).
+- [ ] Logged in users and logged out users are directed to the home page.
 
-## Portfolio
-- [ ] Users should be able to view their portfolio. 
-- [ ] Users should be able to create a new portfolio. 
-- [ ] Users should be able to update their portfolio (add fake money). 
-- [ ] Users should be able to delete their portfolio (selling stocks). 
+## Garments
+- [ ] Users should be able to view all Products.
+- [ ] Admin should be able to create a Product. 
+- [ ] Admin should be able to update their Product(s). 
+- [ ] Admin should be able to delete their Product(s). 
 
-## Stock Details
-- [ ] Users should be able to view details of selected stocks. 
-- [ ] Users should be able to purchase stocks and add them to their portfolio. 
-- [ ] Users should be able to update the amount of stocks they want to purchase. 
-- [ ] Users should be able to delete stocks from their order. 
+## Reviews
+- [ ] Users should be able to view all reviews on a Product. 
+- [ ] Users should be able to create a review for a Product. 
+- [ ] Users should be able to update their review for a Product. 
+- [ ] Users should be able to delete their review from a Product. 
 
-## Watchlist
-- [ ] Users should be able to view all of their watched stocks. 
-- [ ] Users should be able to add a stock to their watchlist. 
-- [ ] Users should be able to remove a stock from their watchlist. 
+## Shopping Cart
+- [ ] Users should be able to view all products added to their cart. 
+- [ ] Users should be able to add products to their shopping cart.
+- [ ] Users should be able to remove products from their shopping cart. 
+- [ ] Users should be able to preform a "transaction" to complete their purchase. 
 
-## Search
-- [ ] Users should be able to search for a stock by name.
+## Favorites
+- [ ] Users should be able to view all of their favorite products.
+- [ ] Users should be able to favorite products.
+- [ ] Users should be able to delete products from their favorites.
+
+## Bonus: Search
+- [ ] Users should be able to search for Products.
 - [ ] Users should be able to view the results of their search.
 
-## Bonus: Transactions
-- [ ] Users should be able to view their transaction history.
-- [ ] Users should be able to "order" stocks at a certain time/frequency.
-- [ ] Users should be able to cancel transactions.
+## Bonus: Past Orders/Reorder
+- [ ] Users should be able to view their past orders.
+- [ ] Users should be able to reorder any of their past orders.
