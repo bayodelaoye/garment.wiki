@@ -1,4 +1,5 @@
-![Capture](https://github.com/user-attachments/assets/cea8fa52-4739-4828-84e8-ff3810152191)
+![Capture](https://github.com/user-attachments/assets/1d7ced38-1af5-4265-946d-79370b406aea)
+
 
 # **Tables**
 ## `users`
@@ -12,6 +13,7 @@
 | username    | string    | not null, unique          |
 | hashed_password | string| not null                  |
 | profile_url | string    | not null                  |
+| is_admin    | boolean   | not null                  |
 | created_at  | datetime  | not null                  |
 | updated_at  | datetime  | not null                  |
 
