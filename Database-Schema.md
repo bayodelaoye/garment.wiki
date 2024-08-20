@@ -11,7 +11,6 @@
 | email       | string    | not null, unique          |
 | username    | string    | not null, unique          |
 | hashed_password | string| not null                  |
-| profile_url | string    | not null                  |
 | created_at  | datetime  | not null                  |
 | updated_at  | datetime  | not null                  |
 
