@@ -12,8 +12,8 @@
 | username    | string    | not null, unique          |
 | hashed_password | string| not null                  |
 | profile_url | string    | not null                  |
-| created_at  | datetime  |                           |
-| updated_at  | datetime  |                           |
+| created_at  | datetime  | not null                  |
+| updated_at  | datetime  | not null                  |
 
 ## `garments`
 
@@ -27,24 +27,25 @@
 | description | string    | not null              |
 | inventory   | integer   | not null              |
 | category    | string    | not null              |
-| created_at  | datetime  |                       |
-| updated_at  | datetime  |                       |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
 
-## `garment_images `
+* `user_id` references `users` table
+
+## `garment_images`
 
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
 | id            | integer   | not null, primary key |
-| user_id       | integer   | not null, foreign key |
 | garment_id    | integer   | not null, foreign key |
 | url           | string    | not null              |
 | preview       | boolean   | not null              |
-| created_at    | datetime  |                       |
-| updated_at    | datetime  |                       |
+| created_at    | datetime  | not null              |
+| updated_at    | datetime  | not null              |
 
-* `user_id` references `users` table
+* `garment_id` references `garments` table
 
-## `reviews `
+## `reviews`
 
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
@@ -53,11 +54,11 @@
 | garment_id    | integer   | not null, foreign key |
 | review        | string    | not null              |
 | stars         | integer   | not null              |
-| created_at    | datetime  |                       |
-| updated_at    | datetime  |                       |
+| created_at    | datetime  | not null              |
+| updated_at    | datetime  | not null              |
 
-* `portfolio_id` references `portfolios` table
-* `stock_id` references `stocks` table
+* `user_id` references `users` table
+* `garment_id` references `garments` table
 
 ## `cart`
 
@@ -65,11 +66,10 @@
 |---------------|-----------|--------------------------------|
 | id            | integer   | not null, primary key          |
 | user_id       | integer   | not null, foreign key          |
-| created_at    | datetime  |                                |
-| updated_at    | datetime  |                                |
+| created_at    | datetime  | not null                       |
+| updated_at    | datetime  | not null                       |
 
-* `stock_id` references `stocks` table
-* `portfolio_id` references `portfolios` table
+* `user_id` references `users` table
 
 ## `cart_items`
 
@@ -79,10 +79,11 @@
 | cart_id       | integer   | not null, foreign key          |
 | garment_id    | integer   | not null, foreign key          |
 | quantity      | integer   | not null                       |
-| created_at    | datetime  |                                |
-| updated_at    | datetime  |                                |
+| created_at    | datetime  | not null                       |
+| updated_at    | datetime  | not null                       |
 
-* `user_id` references `users` table
+* `cart_id` references `cart` table
+* `garment_id` references `garments` table
 
 ## `favorites`
 
@@ -94,5 +95,5 @@
 | created_at    | datetime  | not null                       |
 | updated_at    | datetime  | not null                       |
 
-* `stock_id` references `stocks` table
-* `watchlist_id` references `watch_lists` table
+* `user_id` references `users` table
+* `garment_id` references `garments` table
