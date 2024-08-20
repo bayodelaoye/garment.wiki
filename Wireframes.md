@@ -6,6 +6,11 @@
 
 ![Desktop - 2](https://github.com/user-attachments/assets/346dc1fc-3dc1-4ddf-9882-9311e3e528d3)
 
-# **Admin page**
+# **Create a garment page**
 
-![Desktop - 3](https://github.com/user-attachments/assets/4e5f904e-d59d-4885-a062-86e9fcb5a28a)
+![Desktop - 3 (1)](https://github.com/user-attachments/assets/46329c6d-b746-45ec-94d8-aab8f2e6a318)
+
+# **Delete a garment modal**
+
+![Desktop - 4](https://github.com/user-attachments/assets/65aa6be9-d9ea-4ae8-9093-0d86c4c2b6bb)
+
