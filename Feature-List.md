@@ -6,9 +6,9 @@
 
 ## Garments
 - [ ] Users should be able to view all Products.
-- [ ] Admin should be able to create a Product. 
-- [ ] Admin should be able to update their Product(s). 
-- [ ] Admin should be able to delete their Product(s). 
+- [ ] Users should be able to create a Product. 
+- [ ] Users should be able to update their Product(s). 
+- [ ] Users should be able to delete their Product(s). 
 
 ## Reviews
 - [ ] Users should be able to view all reviews on a Product. 
