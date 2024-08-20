@@ -114,23 +114,23 @@
   * When I'm on the `/cart` page:
     * I can remove any item from my cart.
 
-### Search
+## Favorites
 
-* As a logged in _or_ logged out user, I want to be able to search for a stock. 
-  * When I'm on the `/stocks/search`, pages:
-    * I can enter the company name or stock symbol. 
-      * So that I can view a list of possible matches as the search result. 
-    * I can click on a stock.
-      * So I can view the details of the stock. 
+### Create/Select a favorite garment
 
+* As a logged in user, I want to be able to add a garment to my list of favorites.  
+  * When I'm on the `/favorites` page:
+    * I can see a section that displays all my favorite products. 
+    * Each product should be represented with its name and an image.
 
-### Transactions
+### View favorites
 
-* As a logged in user, I want to be able to view my transaction history. 
-  * When I'm on the `/transactions pages:
-    * I can view a list of the 30 most recent transactions. 
-    * I can select a time line for transactions. 
-    * I can filter the list by transaction type or stock name.
-    * I can sort the list by date or amount.  
-    * I can click a transaction to see the details.
-      * So that I can cancel a pending transaction. 
+* As a logged in user, I want to be able to view my list of favorite garments.  
+  * When I'm on the `/product/:garmentId` page:
+    * I can click on a "Add to Favorites" button to add the garment to my favorites list.
+
+### Delete a garment from favorites list
+
+* As a logged in user, I want to be able to remove a garment from my list of favorites.  
+  * When I'm on a garment's detail page at `/product/:garmentId and the garment is already in my favorites
+    * I can click on a "Remove from Favorites" button to remove the garment from my favorites list.
