@@ -20,7 +20,7 @@
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | user_id     | integer   | not null, foreign key |
-| title       | string    | not null              |
+| title       | string    | not null, unique      |
 | price       | decimal   | not null              |
 | discounted_price | decimal| not null            |
 | description | string    | not null              |
